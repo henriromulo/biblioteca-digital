@@ -64,27 +64,16 @@ biblioteca-digital/
 Etapas de desenvolvimento
 
 Preparação do HDD.
-
 Criação da partição GPT.
-
 Formatação em ext4.
-
 Configuração da montagem persistente.
-
 Criação das primeiras categorias e diretórios.
-
 Documentação da infraestrutura.
-
 Criação do container LXC.
-
 Configuração do ambiente Python.
-
 Desenvolvimento do backend.
-
 Desenvolvimento do frontend.
-
 Implementação do catálogo.
-
 Testes e validação.
 
 Documentação
