@@ -1,4 +1,3 @@
-# biblioteca-digital
 
 # Biblioteca Digital
 
